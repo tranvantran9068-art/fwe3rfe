@@ -1,0 +1,7 @@
+echo "# fwe3rfe" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/tranvantran9068-art/fwe3rfe.git
+git push -u origin main
